@@ -1,0 +1,12 @@
+h1 {
+  color: rgb(255, 0, 64);
+}
+
+
+.grapes{
+  height:200px;
+ width: 300px;
+  border: 15px solid green;
+  padding: 2px;
+  margin: 20px;
+}
